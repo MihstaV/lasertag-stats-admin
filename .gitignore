@@ -1,0 +1,10 @@
+build/
+out/
+*.keystore
+*.jks
+*.apk
+*.idsig
+*.zip
+# Фирменные звуки и пресеты LaserWar — не публикуются
+admin/assets/sounds/
+admin/assets/pc_characters/
